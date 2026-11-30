@@ -219,7 +219,6 @@ function report_table($conn, $sql, array $headers, $tableId, $title, array $opti
     $html  = '<div class="report-buttons mb-2"></div>';
     $html .= '<div class="table-responsive">';
     $html .= '<table id="' . h($tableId) . '" class="table table-striped table-bordered report-table"'
-           . ' data-org="CEELKA OSMAN SALAD"'
            . ' data-title="' . h($title) . '" data-mode="' . ($statement ? 'statement' : 'list') . '">';
     $html .= '<thead><tr>';
     foreach ($headers as $head) {

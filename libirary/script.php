@@ -27,7 +27,8 @@
   $(function () {
     if ($("#example1").length) {
       $("#example1").DataTable({
-        "responsive": true, "lengthChange": false, "autoWidth": false,
+        "responsive": true, "lengthChange": true, "autoWidth": false, "pageLength": 15, "lengthMenu": [10,15,25,50,100], "order": [],
+        "language": {"search": "", "searchPlaceholder": "Search...", "lengthMenu": "Show _MENU_"},
         "buttons": ["copy", "csv", "excel", "pdf", "print", "colvis"]
       }).buttons().container().appendTo('#example1_wrapper .col-md-6:eq(0)');
     }
@@ -44,3 +45,4 @@
     }
   });
 </script>
+<script src="dist/js/custom.js"></script>

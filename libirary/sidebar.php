@@ -1,9 +1,9 @@
 
-<aside class="main-sidebar sidebar-dark-primary elevation-4">
+<aside class="main-sidebar sidebar-dark-primary elevation-8 ">
 
     <a href="index.php" class="brand-link">
-      <img src="dist/img/OsmanSalad.png" alt="AdminLTE Logo" class="brand-image img-circle elevation-3" style="opacity: .8">
-      <span class="brand-text font-weight-light">Ceelka Osman Salad</span>
+      <img src="dist/img/OsmanSalad.png" alt="Logo" class="brand-image img-circle elevation-3" >
+      <span class="brand-text font-weight-bold" style="font-size: 15px;" >Ceelka Osman Salad</span>
     </a>
     <!-- Sidebar -->
     <div class="sidebar">
@@ -30,10 +30,132 @@
             </a>
           </li>
 
-          <!-- Professional Reports (tabs on the dashboard page) -->
+    <!-- Admin Area   -->
+    
+      <li class="nav-item" >
+            <a href="#" class="nav-link">
+              <i class="nav-icon fas fa-toolbox"></i>
+              <p>
+                Admin Area
+                <i class="fas fa-angle-left right"></i>
+                <span class="badge badge-info right">1</span>
+              </p>
+            </a>
+
+            <ul class="nav nav-treeview">
+              <li class="nav-item">
+                <a href="VeiwUser.php" class="nav-link">
+                  <i class="fas fa-user nav-icon"></i>
+                  <p>Users</p>
+                </a>
+              </li>
+
+            </ul>
+      </li>
+          <!-- ends   -->
+
+          <!-- Transaction Area   -->
+          
+      <li class="nav-item">
+            <a href="#" class="nav-link ">
+              <i class="nav-icon fas fa-briefcase"></i>
+              <p>
+                Transaction Area
+                <i class="fas fa-angle-left right"></i>
+                <span class="badge badge-info right">6</span>
+              </p>
+            </a>
+
+            <ul class="nav nav-treeview">
+
+              <li class="nav-item">
+                <a href="VeiwCustomer.php" class="nav-link">
+                  <i class="fas fa-portrait nav-icon"></i>
+                  <p>Customers</p>
+                </a>
+              </li>
+
+              <li class="nav-item">
+                <a href="VeiwCharge.php" class="nav-link">
+                  <i class="fas fa-money-bill-wave nav-icon"></i>
+                  <p>Charge</p>
+                </a>
+              </li>
+
+              <li class="nav-item">
+                <a href="VeiwChargeAndReceipt.php" class="nav-link">
+                  <i class="fas fa-money-bill-wave nav-icon"></i>
+                  <p>Charge &amp; Receipt</p>
+                </a>
+              </li>
+
+              <li class="nav-item">
+                <a href="VeiwReceive.php" class="nav-link">
+                  <i class="fas fa-hand-holding-usd nav-icon"></i>
+                  <p>Receipts</p>
+                </a>
+              </li>
+
+              <li class="nav-item">
+                <a href="VeiwAccoun.php" class="nav-link">
+                  <i class="fas fa-shopping-bag nav-icon"></i>
+                  <p>Accounts</p>
+                </a>
+              </li>
+
+              <li class="nav-item">
+                <a href="VeiwSupplier.php" class="nav-link">
+                  <i class="fas fa-clipboard-list nav-icon"></i>
+                  <p>Suppliers</p>
+                </a>
+              </li>
+
+              <li class="nav-item">
+                <a href="VeiwPayment.php" class="nav-link">
+                  <i class="fas fa-money-bill-wave nav-icon"></i>
+                  <p>Payments</p>
+                </a>
+              </li>
+
+            </ul>
+
+      </li>
+          <!-- ends   -->
+
+          <!-- Employee Area   -->
+      <li class="nav-item" >
+            <a href="#" class="nav-link ">
+              <i class="nav-icon fas fa-users"></i>
+              <p>
+                Employee Area
+                <i class="fas fa-angle-left right"></i>
+                <span class="badge badge-info right">2</span>
+              </p>
+            </a>
+
+            <ul class="nav nav-treeview">
+              <li class="nav-item">
+                <a href="VeiwEmployees.php" class="nav-link">
+                  <i class="fas fa-user nav-icon"></i>
+                  <p>Employees</p>
+                </a>
+              </li>
+              
+               <li class="nav-item">
+                <a href="VeiwSalary.php" class="nav-link">
+                  <i class="fas fa-money-bill-wave nav-icon"></i>
+                  <p>Salary Payments</p>
+                </a>
+              </li>
+
+            </ul>
+      </li>
+          <!-- ends   -->
+
+          <!-- Reports (tabs on the dashboard page) -->
           <li class="nav-item">
             <a href="index.php#report-customer" class="nav-link">
-              <i class="nav-icon fas fa-chair"></i>
+              <i class="nav-icon fas fa-chart-line"></i>
               <p>
                 Reports
                 <i class="fas fa-angle-left right"></i>
@@ -65,128 +187,6 @@
                   <p>Accoun Report</p>
                 </a>
               </li>
-            </ul>
-          </li>
-          <!-- ends   -->
-
-    <!-- Admin Area   -->
-    
-      <li class="nav-item" >
-            <a href="#" class="nav-link">
-              <i class="nav-icon fas fa-toolbox"></i>
-              <p>
-                Admin Area
-                <i class="fas fa-angle-left right"></i>
-                <span class="badge badge-info right">1</span>
-              </p>
-            </a>
-
-            <ul class="nav nav-treeview">
-              <li class="nav-item">
-                <a href="VeiwUser.php" class="nav-link">
-                  <i class="fas fa-user nav-icon"></i>
-                  <p>Users Veiw</p>
-                </a>
-              </li>
-
-            </ul>
-          </li>
-          <!-- ends   -->
-
-          <!-- Transaction Area   -->
-          
-      <li class="nav-item">
-            <a href="#" class="nav-link ">
-              <i class="nav-icon fas fa-briefcase"></i>
-              <p>
-                Transaction Area
-                <i class="fas fa-angle-left right"></i>
-                <span class="badge badge-info right">6</span>
-              </p>
-            </a>
-
-            <ul class="nav nav-treeview">
-
-              <li class="nav-item">
-                <a href="VeiwCustomer.php" class="nav-link">
-                  <i class="fas fa-portrait nav-icon"></i>
-                  <p>Customer Veiw </p>
-                </a>
-              </li>
-
-              <li class="nav-item">
-                <a href="VeiwCharge.php" class="nav-link">
-                  <i class="fas fa-money-bill-wave nav-icon"></i>
-                  <p>Charge</p>
-                </a>
-              </li>
-
-              <li class="nav-item">
-                <a href="VeiwChargeAndReceipt.php" class="nav-link">
-                  <i class="fas fa-money-bill-wave nav-icon"></i>
-                  <p>Charge & Receipt </p>
-                </a>
-              </li>
-
-              <li class="nav-item">
-                <a href="VeiwReceive.php" class="nav-link">
-                  <i class="fas fa-hand-holding-usd nav-icon"></i>
-                  <p>Receipt Veiw </p>
-                </a>
-              </li>
-
-              <li class="nav-item">
-                <a href="VeiwAccoun.php" class="nav-link">
-                  <i class="fas fa-shopping-bag nav-icon"></i>
-                  <p>Accoun Veiw </p>
-                </a>
-              </li>
-
-              <li class="nav-item">
-                <a href="VeiwSupplier.php" class="nav-link">
-                  <i class="fas fa-clipboard-list nav-icon"></i>
-                  <p>Supplier Veiw </p>
-                </a>
-              </li>
-
-              <li class="nav-item">
-                <a href="VeiwPayment.php" class="nav-link">
-                  <i class="fas fa-money-bill-wave nav-icon"></i>
-                  <p>Payment Veiw </p>
-                </a>
-              </li>
-
-            </ul>
-
-          </li>
-          <!-- ends   -->
-
-          <!-- Employee Area   -->
-      <li class="nav-item" >
-            <a href="#" class="nav-link ">
-              <i class="nav-icon fas fa-users"></i>
-              <p>
-                Employee Area
-                <i class="fas fa-angle-left right"></i>
-                <span class="badge badge-info right">2</span>
-              </p>
-            </a>
-
-            <ul class="nav nav-treeview">
-              <li class="nav-item">
-                <a href="VeiwEmployees.php" class="nav-link">
-                  <i class="fas fa-user nav-icon"></i>
-                  <p>Employee Veiw </p>
-                </a>
-              </li>
-              
-               <li class="nav-item">
-                <a href="VeiwSalary.php" class="nav-link">
-                  <i class="fas fa-money-bill-wave nav-icon"></i>
-                  <p>Salary Payment </p>
-                </a>
-              </li>
-
             </ul>
           </li>
           <!-- ends   -->
