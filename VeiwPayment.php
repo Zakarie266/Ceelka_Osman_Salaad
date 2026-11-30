@@ -1,6 +1,8 @@
 <?php 
 session_start();
 include("conn.php");
+require_once __DIR__ . '/libirary/functions.php';
+require_login();
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -62,7 +64,7 @@ include("conn.php");
     <!-- Main content -->
   <div class="card">
        <div class="card-header">
-         <h3 class="card-title">Payment Veiw Table</h3>
+         <h3 class="card-title">Payment List</h3>
          <br>
   </div>
  <!-- /.card-header -->
@@ -71,7 +73,7 @@ include("conn.php");
      <div class="col-md-10"></div>
      <div class="col-md-2">
       <br>
-      <button type="button" class="btn btn-success fas fa-edit" data-toggle="modal" data-target="#insert_payment_modal">
+      <button type="button" class="btn btn-success btn-add" data-toggle="modal" data-target="#insert_payment_modal">
        Add Payment
       </button>
      </div>

@@ -1,6 +1,8 @@
 <?php 
 session_start();
 include("conn.php");
+require_once __DIR__ . '/libirary/functions.php';
+require_login();
 $data = mysqli_query($conn,"SELECT month_date FROM `receipt` ORDER BY rv_id DESC LIMIT 1");
 while ($ros = mysqli_fetch_array($data)) {
 $tarikh = $ros[0];  
@@ -66,7 +68,7 @@ $tarikh = $ros[0];
     <!-- Main content -->
   <div class="card">
        <div class="card-header">
-         <h3 class="card-title">Receipt Payment Veiw Table</h3>
+         <h3 class="card-title">Receipt List</h3>
          <br>
   </div>
  <!-- /.card-header -->
@@ -75,7 +77,7 @@ $tarikh = $ros[0];
      <div class="col-md-10"></div>
      <div class="col-md-2">
       <br>
-      <button type="button" id="customer" class="btn btn-success fas fa-edit" data-toggle="modal" data-target="#insert_receive_modal">
+      <button type="button" id="customer" class="btn btn-success btn-add" data-toggle="modal" data-target="#insert_receive_modal">
        Add Receipt
       </button>
      </div>
@@ -143,7 +145,7 @@ $tarikh = $ros[0];
                     }
                     ?>
                     <?php 
-                    $soo_daabac = mysqli_query($conn, "SELECT r.rv_id,concat(c.cust_id,' ',c.CustomerName),r.amount,r.discount,r.remainder,a.acc_name,r.month_date FROM receipt r JOIN customer c ON r.cust_id=c.cust_id JOIN accoun a ON a.acc_id=r.to_acc ORDER BY r.rv_id DESC LIMIT 6 ");
+                    $soo_daabac = mysqli_query($conn, "SELECT r.rv_id,concat(c.cust_id,' ',c.CustomerName),r.amount,r.discount,r.remainder,a.acc_name,r.month_date FROM receipt r JOIN customer c ON r.cust_id=c.cust_id JOIN accoun a ON a.acc_id=r.to_acc ORDER BY r.rv_id DESC ");
                     while ($res = mysqli_fetch_array($soo_daabac)) { ?>
                     <td><?php echo $res[0];  ?></td>
                     <td><?php echo $res[1];  ?></td>

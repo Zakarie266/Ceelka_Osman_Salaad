@@ -19,7 +19,7 @@ $months    = report_options($conn, 'months');
 <head>
   <?php include(__DIR__ . "/libirary/head.php"); ?>
 </head>
-<body class="hold-transition sidebar-mini layout-fixed" background="./dist/img/ceelka_osman.jpg" style="background-repeat: round;  opacity: 0.9;" >
+<body class="hold-transition sidebar-mini layout-fixed">
 <div class="wrapper">
 
   <!-- Preloader -->
@@ -90,7 +90,7 @@ $months    = report_options($conn, 'months');
 
         <!-- ============ DASHBOARD : chart + company card ============ -->
         <div class="row">
-          <div class="col-lg-8">
+          <div class="col-lg-12">
             <div class="card">
               <div class="card-header border-0">
                 <h3 class="card-title"><i class="fas fa-chart-bar mr-1"></i> Charged vs Received (last 12 months)</h3>
@@ -104,7 +104,7 @@ $months    = report_options($conn, 'months');
               </div>
             </div>
           </div>
-          <div class="col-lg-4">
+          <!-- <div class="col-lg-4">
             <div class="card card-widget widget-user shadow">
               <div class="widget-user-header bg-info">
                 <h3 class="widget-user-username">CEELKA BIYAHA</h3>
@@ -136,7 +136,7 @@ $months    = report_options($conn, 'months');
                 </div>
               </div>
             </div>
-          </div>
+          </div> -->
         </div>
 
         <!-- ============ PROFESSIONAL REPORTS ============ -->
@@ -302,8 +302,6 @@ $(function () {
         $target.html(html);
         $target.find('table.report-table').each(function () {
           var $t    = $(this);
-          var orgName  = $t.data('org') || 'CEELKA OSMAN SALAD'; 
-          var period   = $t.data('period') || '';
           var title = $t.data('title') || document.title;
           var list  = ($t.data('mode') === 'list');
           var table = $t.DataTable({

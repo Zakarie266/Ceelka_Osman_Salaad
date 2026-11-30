@@ -1,6 +1,8 @@
 <?php 
 session_start();
 include("conn.php");
+require_once __DIR__ . '/libirary/functions.php';
+require_login();
 $data = mysqli_query($conn,"SELECT month_data FROM `invoice` ORDER BY invo_id DESC LIMIT 1");
 while ($ros = mysqli_fetch_array($data)) {
 $tariikh = $ros[0];  
@@ -95,7 +97,7 @@ $tariikh = $ros[0];
     <!-- Main content -->
   <div class="card">
        <div class="card-header">
-         <h3 class="card-title">Charge Veiw Table</h3>
+         <h3 class="card-title">Charge List</h3>
          <br>
   </div>
  <!-- /.card-header -->
@@ -205,7 +207,7 @@ $tariikh = $ros[0];
                     }
                     ?>
                     <?php 
-                    $soo_daabac = mysqli_query($conn, "SELECT i.invo_id,concat(c.cust_id,' ',c.CustomerName),i.mchore,i.mcdanbe,i.farqi,i.rate,i.balance,i.month_data  FROM customer c JOIN invoice i ON c.cust_id=i.cust_id ORDER BY i.invo_id DESC LIMIT 6");
+                    $soo_daabac = mysqli_query($conn, "SELECT i.invo_id,concat(c.cust_id,' ',c.CustomerName),i.mchore,i.mcdanbe,i.farqi,i.rate,i.balance,i.month_data  FROM customer c JOIN invoice i ON c.cust_id=i.cust_id ORDER BY i.invo_id DESC ");
                     while ($res = mysqli_fetch_array($soo_daabac)) { ?>
                     <td><?php echo $res[0];  ?></td>
                     <td><?php echo $res[1];  ?></td>
