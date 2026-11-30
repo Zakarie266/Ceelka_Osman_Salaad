@@ -1,6 +1,5 @@
 <?php
- require_once __DIR__ . '/conn.php';
- require_once __DIR__ . '/libirary/functions.php';
+require_login(false,'../login.php')
     error_reporting(0);
 
    include 'backup_function.php';
