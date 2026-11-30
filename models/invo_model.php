@@ -28,7 +28,7 @@
                 <div class="col-lg-6"> 
                 <div class="form-group">
                     <label >MC Hore</label>
-                    <input type="text" class="form-control" name="mchore" id="muhore" irequired=""  >
+                    <input type="text" class="form-control" name="mchore" id="mchore" irequired=""  >
                 </div>
                 </div>
                 <div class="col-lg-6"> 
