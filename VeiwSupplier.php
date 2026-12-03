@@ -9,9 +9,9 @@ require_login();
 <head>
  <?php include("libirary/head.php"); ?>
 </head>
-<body class="hold-transition sidebar-mini layout-fixed">
+<body>
 
- <div class="wrapper">
+ <div class="min-h-screen flex flex-col">
   <!-- Preloader -->
 
 
@@ -25,11 +25,11 @@ require_login();
   <!-- Sidebar Menu -->
 
   <!-- Content Wrapper. Contains page content -->
-  <div class="content-wrapper">
+  <div class="app-content app-offset bg-surface">
     <!-- Content Header (Page header) -->
-    <div class="content-header">
-      <div class="container-fluid">
-        <div class="row mb-2">
+    <div class="px-2 py-[15px]">
+      <div class="w-full px-2">
+        <div class="grid grid-cols-12 gap-x-[15px] mb-2">
           
         </div><!-- /.row -->
       </div><!-- /.container-fluid -->
@@ -37,24 +37,24 @@ require_login();
     <!-- /.content-header -->
 
     <!-- Main content -->
-  <div class="card">
-       <div class="card-header">
-         <h3 class="card-title">Supplier List</h3>
+  <div class="ui-card">
+       <div class="ui-card-header">
+         <h3 class="ui-card-title">Supplier List</h3>
          <br>
   </div>
  <!-- /.card-header -->
   
-    <div class="row md-2">
-     <div class="col-md-10"></div>
-     <div class="col-md-2">
+    <div class="grid grid-cols-12 gap-x-[15px]">
+     <div class="col-span-12 md:col-span-10"></div>
+     <div class="col-span-12 md:col-span-2">
       <br>
-      <button type="button" class="btn btn-success btn-add" data-toggle="modal" data-target="#insert_supplier_modal">
+      <button type="button" class="ui-btn ui-btn-add" data-modal-open="#insert_supplier_modal">
        Add Supplier
       </button>
      </div>
     </div>
-   <div class="card-body">
-     <table id="example1" class="table table-bordered table-striped">
+   <div class="ui-card-body">
+     <table id="example1" class="ui-table">
                   <thead>
                   <tr>
                     <th>ID</th>
@@ -123,10 +123,10 @@ require_login();
                     <td><?php echo $res[5];  ?></td>
 
                     <td>
-                     <button type="button" alt="<?php echo $res['supp_id'];  ?>" class="btn btn-warning getedit" ><i class="fas fa-edit"></i></button>
+                     <button type="button" alt="<?php echo $res['supp_id'];  ?>" class="ui-btn ui-btn-warning getedit" ><i class="fas fa-edit"></i></button>
                     </td>
                     <td>
-                      <a href="VeiwSupplier.php?idd=<?php echo $res['supp_id']; ?>" onclick='return confirm("Matireysa Xogtaan ?")' class="btn btn-danger"><i class="fas fa-trash"></i></a>
+                      <a href="VeiwSupplier.php?idd=<?php echo $res['supp_id']; ?>" onclick='return confirm("Matireysa Xogtaan ?")' class="ui-btn ui-btn-danger"><i class="fas fa-trash"></i></a>
                     </td>
                   </tr>
                    <?php 
@@ -140,9 +140,6 @@ require_login();
   </div> <!-- /.content-wrapper -->
 
   <!-- Control Sidebar -->
-  <aside class="control-sidebar control-sidebar-dark">
-    <!-- Control sidebar content goes here -->
-  </aside>
   <!-- /.control-sidebar -->
   </div>
   

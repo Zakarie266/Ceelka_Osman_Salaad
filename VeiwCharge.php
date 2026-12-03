@@ -44,9 +44,9 @@ $tariikh = $ros[0];
      });
 </script>
 </head>
-<body class="hold-transition sidebar-mini layout-fixed">
+<body>
 
- <div class="wrapper">
+ <div class="min-h-screen flex flex-col">
   <!-- Preloader -->
 
 
@@ -60,11 +60,11 @@ $tariikh = $ros[0];
   <!-- Sidebar Menu -->
 
   <!-- Content Wrapper. Contains page content -->
-  <div class="content-wrapper">
+  <div class="app-content app-offset bg-surface">
     <!-- Content Header (Page header) -->
-    <div class="content-header">
-      <div class="container-fluid">
-        <div class="row mb-2">
+    <div class="px-2 py-[15px]">
+      <div class="w-full px-2">
+        <div class="grid grid-cols-12 gap-x-[15px] mb-2">
           
         </div><!-- /.row -->
       </div><!-- /.container-fluid -->
@@ -72,28 +72,28 @@ $tariikh = $ros[0];
     <!-- /.content-header -->
 
     <!-- Main content -->
-  <div class="card">
-       <div class="card-header">
-         <h3 class="card-title">Charge List</h3>
+  <div class="ui-card">
+       <div class="ui-card-header">
+         <h3 class="ui-card-title">Charge List</h3>
          <br>
   </div>
  <!-- /.card-header -->
 
-    <div class="row md-2">
-     <div class="col-md-8">
+    <div class="grid grid-cols-12 gap-x-[15px]">
+     <div class="col-span-12 md:col-span-8">
        <input type="hidden" name="ut" value="<?php $id= $_SESSION['id']; ?>">
      </div>
-     <div class="col-md-2">
+     <div class="col-span-12 md:col-span-2">
      </div>
-     <div class="col-md-2">
+     <div class="col-span-12 md:col-span-2">
       <br>
-      <button type="button" class="btn btn-success btn-add" data-toggle="modal" data-target="#insert_invoice_modal">
+      <button type="button" class="ui-btn ui-btn-add" data-modal-open="#insert_invoice_modal">
        Add Charge
       </button>
      </div>
     </div>
-   <div class="card-body">
-     <table id="example1" class="table table-bordered table-striped">
+   <div class="ui-card-body">
+     <table id="example1" class="ui-table">
                   <thead>
                   <tr>
                     <th>Ch-No.</th>
@@ -196,10 +196,10 @@ $tariikh = $ros[0];
                     <td><?php echo $res[7];  ?></td>
 
                     <td>
-                     <button type="button" alt="<?php echo $res['invo_id'];  ?>" class="btn btn-warning getedit" ><i class="fas fa-edit"></i></button>
+                     <button type="button" alt="<?php echo $res['invo_id'];  ?>" class="ui-btn ui-btn-warning getedit" ><i class="fas fa-edit"></i></button>
                     </td>
                     <td>
-                      <a href="VeiwChargeAndReceipt.php?idd=<?php echo $res['invo_id']; ?>" onclick='return confirm("Matireysa Xogtaan ?")' class="btn btn-danger"><i class="fas fa-trash"></i></a>
+                      <a href="VeiwChargeAndReceipt.php?idd=<?php echo $res['invo_id']; ?>" onclick='return confirm("Matireysa Xogtaan ?")' class="ui-btn ui-btn-danger"><i class="fas fa-trash"></i></a>
                     </td>
                     
                   </tr>
@@ -214,9 +214,6 @@ $tariikh = $ros[0];
   </div> <!-- /.content-wrapper -->
 
   <!-- Control Sidebar -->
-  <aside class="control-sidebar control-sidebar-dark">
-    <!-- Control sidebar content goes here -->
-  </aside>
   <!-- /.control-sidebar -->
   </div>
   

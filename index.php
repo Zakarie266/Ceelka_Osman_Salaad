@@ -19,93 +19,93 @@ $months    = report_options($conn, 'months');
 <head>
   <?php include(__DIR__ . "/libirary/head.php"); ?>
 </head>
-<body class="hold-transition sidebar-mini layout-fixed">
-<div class="wrapper">
+<body>
+<div class="min-h-screen flex flex-col">
 
   <!-- Preloader -->
-  <div class="preloader flex-column justify-content-center align-items-center">
-    <img class="animation__shake" src="dist/img/OsmanSalad.png" alt="Ceelka Osman Salad" height="60" width="60">
+  <div class="preloader fixed inset-0 z-[9999] flex flex-col items-center justify-center bg-white">
+    <img class="animate-shake" src="dist/img/OsmanSalad.png" alt="Ceelka Osman Salad" height="60" width="60">
   </div>
 
   <?php include(__DIR__ . "/libirary/navbar.php"); ?>
   <?php include(__DIR__ . "/libirary/sidebar.php"); ?>
 
-  <div class="content-wrapper">
-    <div class="content-header">
-      <div class="container-fluid">
-        <div class="row mb-2">
-          <div class="col-sm-6">
-            <h1 class="m-0">Dashboard</h1>
+  <div class="app-content app-offset bg-surface">
+    <div class="px-2 py-[15px]">
+      <div class="w-full px-2">
+        <div class="grid grid-cols-12 gap-x-[15px] mb-2">
+          <div class="col-span-12 sm:col-span-6">
+            <h1 class="m-0 text-[1.6rem] font-bold leading-[1.2]">Dashboard</h1>
           </div>
         </div>
       </div>
     </div>
 
-    <section class="content">
-      <div class="container-fluid">
+    <section class="px-2">
+      <div class="w-full px-2">
 
         <!-- ============ DASHBOARD : key numbers ============ -->
-        <div class="row">
-          <div class="col-lg-3 col-6">
-            <div class="small-box bg-info">
-              <div class="inner">
-                <h3><?php echo number_format((float) $stats['accounts_balance']); ?></h3>
-                <p>Total Accouns Balance</p>
+        <div class="grid grid-cols-12 gap-x-[15px]">
+          <div class="col-span-6 lg:col-span-3">
+            <div class="group relative block mb-4 overflow-hidden rounded-card shadow-card text-white bg-gradient-to-br from-[#0891b2] to-[#0e7490]">
+              <div class="p-[10px]">
+                <h3 class="m-0 mb-[10px] text-[2rem] max-sm:text-[1.5rem] font-extrabold leading-[1.2] whitespace-nowrap"><?php echo number_format((float) $stats['accounts_balance']); ?></h3>
+                <p class="mb-4 text-base">Total Accouns Balance</p>
               </div>
-              <div class="icon"><i class="fas fa-chart-pie"></i></div>
-              <a href="VeiwAccoun.php" class="small-box-footer">More info <i class="fas fa-arrow-circle-right"></i></a>
+              <div class="text-black/[.09]"><i class="absolute right-[15px] top-[15px] text-[70px] transition-transform duration-300 group-hover:scale-110 fas fa-chart-pie"></i></div>
+              <a href="VeiwAccoun.php" class="relative z-10 block py-[3px] text-center font-medium text-white no-underline bg-black/[.14] hover:bg-black/20">More info <i class="fas fa-arrow-circle-right"></i></a>
             </div>
           </div>
-          <div class="col-lg-3 col-6">
-            <div class="small-box bg-success">
-              <div class="inner">
-                <h3><?php echo number_format((float) $stats['customers']); ?></h3>
-                <p>Customers</p>
+          <div class="col-span-6 lg:col-span-3">
+            <div class="group relative block mb-4 overflow-hidden rounded-card shadow-card text-white bg-gradient-to-br from-[#10b981] to-[#047857]">
+              <div class="p-[10px]">
+                <h3 class="m-0 mb-[10px] text-[2rem] max-sm:text-[1.5rem] font-extrabold leading-[1.2] whitespace-nowrap"><?php echo number_format((float) $stats['customers']); ?></h3>
+                <p class="mb-4 text-base">Customers</p>
               </div>
-              <div class="icon"><i class="fas fa-user-plus"></i></div>
-              <a href="VeiwCustomer.php" class="small-box-footer">More info <i class="fas fa-arrow-circle-right"></i></a>
+              <div class="text-black/[.09]"><i class="absolute right-[15px] top-[15px] text-[70px] transition-transform duration-300 group-hover:scale-110 fas fa-user-plus"></i></div>
+              <a href="VeiwCustomer.php" class="relative z-10 block py-[3px] text-center font-medium text-white no-underline bg-black/[.14] hover:bg-black/20">More info <i class="fas fa-arrow-circle-right"></i></a>
             </div>
           </div>
-          <div class="col-lg-3 col-6">
-            <div class="small-box bg-warning">
-              <div class="inner">
-                <h3><sup style="font-size: 20px">$</sup><?php echo number_format((float) $stats['charged']); ?></h3>
-                <p>Total Charged</p>
+          <div class="col-span-6 lg:col-span-3">
+            <div class="group relative block mb-4 overflow-hidden rounded-card shadow-card text-white bg-gradient-to-br from-[#f59e0b] to-[#b45309]">
+              <div class="p-[10px]">
+                <h3 class="m-0 mb-[10px] text-[2rem] max-sm:text-[1.5rem] font-extrabold leading-[1.2] whitespace-nowrap"><sup style="font-size: 20px">$</sup><?php echo number_format((float) $stats['charged']); ?></h3>
+                <p class="mb-4 text-base">Total Charged</p>
               </div>
-              <div class="icon"><i class="fas fa-money-bill-wave"></i></div>
-              <a href="VeiwCharge.php" class="small-box-footer">More info <i class="fas fa-arrow-circle-right"></i></a>
+              <div class="text-black/[.09]"><i class="absolute right-[15px] top-[15px] text-[70px] transition-transform duration-300 group-hover:scale-110 fas fa-money-bill-wave"></i></div>
+              <a href="VeiwCharge.php" class="relative z-10 block py-[3px] text-center font-medium text-white no-underline bg-black/[.14] hover:bg-black/20">More info <i class="fas fa-arrow-circle-right"></i></a>
             </div>
           </div>
-          <div class="col-lg-3 col-6">
-            <div class="small-box bg-danger">
-              <div class="inner">
-                <h3><sup style="font-size: 20px">$</sup><?php echo number_format((float) $stats['received']); ?></h3>
-                <p>Total Received</p>
+          <div class="col-span-6 lg:col-span-3">
+            <div class="group relative block mb-4 overflow-hidden rounded-card shadow-card text-white bg-gradient-to-br from-[#f43f5e] to-[#be123c]">
+              <div class="p-[10px]">
+                <h3 class="m-0 mb-[10px] text-[2rem] max-sm:text-[1.5rem] font-extrabold leading-[1.2] whitespace-nowrap"><sup style="font-size: 20px">$</sup><?php echo number_format((float) $stats['received']); ?></h3>
+                <p class="mb-4 text-base">Total Received</p>
               </div>
-              <div class="icon"><i class="fas fa-hand-holding-usd"></i></div>
-              <a href="VeiwReceive.php" class="small-box-footer">More info <i class="fas fa-arrow-circle-right"></i></a>
+              <div class="text-black/[.09]"><i class="absolute right-[15px] top-[15px] text-[70px] transition-transform duration-300 group-hover:scale-110 fas fa-hand-holding-usd"></i></div>
+              <a href="VeiwReceive.php" class="relative z-10 block py-[3px] text-center font-medium text-white no-underline bg-black/[.14] hover:bg-black/20">More info <i class="fas fa-arrow-circle-right"></i></a>
             </div>
           </div>
         </div>
 
         <!-- ============ DASHBOARD : chart + company card ============ -->
-        <div class="row">
-          <div class="col-lg-12">
-            <div class="card">
-              <div class="card-header border-0">
-                <h3 class="card-title"><i class="fas fa-chart-bar mr-1"></i> Charged vs Received (last 12 months)</h3>
+        <div class="grid grid-cols-12 gap-x-[15px]">
+          <div class="col-span-12 lg:col-span-12">
+            <div class="ui-card">
+              <div class="ui-card-header">
+                <h3 class="ui-card-title"><i class="fas fa-chart-bar mr-1"></i> Charged vs Received (last 12 months)</h3>
               </div>
-              <div class="card-body">
+              <div class="ui-card-body">
                 <?php if (count($monthly['labels'])) { ?>
                 <canvas id="monthlyChart" style="min-height: 250px; height: 250px; max-height: 250px; max-width: 100%;"></canvas>
                 <?php } else { ?>
-                <p class="text-muted mb-0">No charge / receipt data yet.</p>
+                <p class="text-[#6c757d] mb-0">No charge / receipt data yet.</p>
                 <?php } ?>
               </div>
             </div>
           </div>
-          <!-- <div class="col-lg-4">
-            <div class="card card-widget widget-user shadow">
+          <!-- <div class="col-span-12 lg:col-span-4">
+            <div class="ui-card card-widget widget-user shadow">
               <div class="widget-user-header bg-info">
                 <h3 class="widget-user-username">CEELKA BIYAHA</h3>
                 <h5 class="widget-user-desc">OSMAN SALAD</h5>
@@ -114,20 +114,20 @@ $months    = report_options($conn, 'months');
                 <img class="img-circle elevation-2" src="dist/img/OsmanSalad.png" alt="Ceelka Osman Salad">
               </div>
               <div class="card-footer">
-                <div class="row">
-                  <div class="col-sm-4 border-right">
+                <div class="grid grid-cols-12 gap-x-[15px]">
+                  <div class="col-span-12 sm:col-span-4 border-right">
                     <div class="description-block">
                       <h5 class="description-header"><?php echo number_format((float) $stats['invoices']); ?></h5>
                       <span class="description-text">CHARGES</span>
                     </div>
                   </div>
-                  <div class="col-sm-4 border-right">
+                  <div class="col-span-12 sm:col-span-4 border-right">
                     <div class="description-block">
                       <h5 class="description-header"><?php echo number_format((float) $stats['receipts']); ?></h5>
                       <span class="description-text">RECEIPTS</span>
                     </div>
                   </div>
-                  <div class="col-sm-4">
+                  <div class="col-span-12 sm:col-span-4">
                     <div class="description-block">
                       <h5 class="description-header"><?php echo number_format((float) $stats['payments']); ?></h5>
                       <span class="description-text">PAYMENTS</span>
@@ -140,14 +140,14 @@ $months    = report_options($conn, 'months');
         </div>
 
         <!-- ============ PROFESSIONAL REPORTS ============ -->
-        <div class="row" id="reports">
-          <div class="col-12">
-            <div class="card card-primary card-outline card-outline-tabs">
-              <div class="card-header p-0 border-bottom-0">
-                <ul class="nav nav-tabs" id="report-tabs" role="tablist">
+        <div class="grid grid-cols-12 gap-x-[15px]" id="reports">
+          <div class="col-span-12">
+            <div class="ui-card border-t-[3px] border-t-brand-600">
+              <div class="ui-card-header p-0 border-b-0">
+                <ul class="flex flex-wrap m-0 p-0 list-none border-b border-[#dee2e6]" id="report-tabs" data-tab-group role="tablist">
                   <?php $first = true; foreach ($reports as $key => $info) { ?>
-                  <li class="nav-item">
-                    <a class="nav-link<?php echo $first ? ' active' : ''; ?>" id="tab-<?php echo $key; ?>" data-toggle="pill"
+                  <li>
+                    <a class="tab-link block px-[1.2rem] py-[.9rem] -mb-px font-semibold text-slate-600 border-t-[3px] border-t-transparent border-b-[3px] border-b-transparent hover:border-t-[#dee2e6] [&.is-active]:border-t-[#007bff]<?php echo $first ? ' is-active' : ''; ?>" id="tab-<?php echo $key; ?>" data-tab="#report-<?php echo $key; ?>"
                        href="#report-<?php echo $key; ?>" role="tab" aria-controls="report-<?php echo $key; ?>">
                       <i class="fas <?php echo $info[1]; ?> mr-1"></i> <?php echo h($info[0]); ?>
                     </a>
@@ -155,14 +155,14 @@ $months    = report_options($conn, 'months');
                   <?php $first = false; } ?>
                 </ul>
               </div>
-              <div class="card-body">
-                <div class="tab-content">
+              <div class="ui-card-body">
+                <div>
 
                   <!-- Customer statement -->
-                  <div class="tab-pane fade show active" id="report-customer" role="tabpanel">
+                  <div class="tab-pane is-active" id="report-customer" role="tabpanel">
                     <form class="report-form" data-report="customer" data-target="#result-customer">
-                      <div class="row">
-                        <div class="col-md-4 form-group">
+                      <div class="grid grid-cols-12 gap-x-[15px]">
+                        <div class="col-span-12 md:col-span-4 mb-4">
                           <label>Customer :</label>
                           <select class="select2" name="id" style="width: 100%;">
                             <option value="">Select Customer Name</option>
@@ -171,19 +171,19 @@ $months    = report_options($conn, 'months');
                             <?php } ?>
                           </select>
                         </div>
-                        <div class="col-md-3 form-group"><label>Start Date:</label><input type="date" name="start" class="form-control"></div>
-                        <div class="col-md-3 form-group"><label>End Date:</label><input type="date" name="end" class="form-control"></div>
-                        <div class="col-md-2 form-group"><label>&nbsp;</label><button type="submit" class="btn btn-success btn-block"><i class="fa fa-search"></i> Search</button></div>
+                        <div class="col-span-12 md:col-span-3 mb-4"><label>Start Date:</label><input type="date" name="start" class="ui-input"></div>
+                        <div class="col-span-12 md:col-span-3 mb-4"><label>End Date:</label><input type="date" name="end" class="ui-input"></div>
+                        <div class="col-span-12 md:col-span-2 mb-4"><label>&nbsp;</label><button type="submit" class="ui-btn ui-btn-success w-full"><i class="fa fa-search"></i> Search</button></div>
                       </div>
                     </form>
                     <div class="report-output" id="result-customer"></div>
                   </div>
 
                   <!-- Account statement -->
-                  <div class="tab-pane fade" id="report-account" role="tabpanel">
+                  <div class="tab-pane" id="report-account" role="tabpanel">
                     <form class="report-form" data-report="account" data-target="#result-account">
-                      <div class="row">
-                        <div class="col-md-4 form-group">
+                      <div class="grid grid-cols-12 gap-x-[15px]">
+                        <div class="col-span-12 md:col-span-4 mb-4">
                           <label>Accoun :</label>
                           <select class="select2" name="id" style="width: 100%;">
                             <option value="">Select Accoun</option>
@@ -192,23 +192,23 @@ $months    = report_options($conn, 'months');
                             <?php } ?>
                           </select>
                         </div>
-                        <div class="col-md-3 form-group"><label>Start Date:</label><input type="date" name="start" class="form-control"></div>
-                        <div class="col-md-3 form-group"><label>End Date:</label><input type="date" name="end" class="form-control"></div>
-                        <div class="col-md-2 form-group"><label>&nbsp;</label><button type="submit" class="btn btn-success btn-block"><i class="fa fa-search"></i> Search</button></div>
+                        <div class="col-span-12 md:col-span-3 mb-4"><label>Start Date:</label><input type="date" name="start" class="ui-input"></div>
+                        <div class="col-span-12 md:col-span-3 mb-4"><label>End Date:</label><input type="date" name="end" class="ui-input"></div>
+                        <div class="col-span-12 md:col-span-2 mb-4"><label>&nbsp;</label><button type="submit" class="ui-btn ui-btn-success w-full"><i class="fa fa-search"></i> Search</button></div>
                       </div>
                     </form>
                     <div class="report-output" id="result-account"></div>
                   </div>
 
                   <!-- Balance report -->
-                  <div class="tab-pane fade" id="report-balance" role="tabpanel">
+                  <div class="tab-pane" id="report-balance" role="tabpanel">
                     <form class="report-form" data-report="balance" data-target="#result-balance">
-                      <div class="row">
-                        <div class="col-md-3 form-group">
-                          <button type="submit" data-variant="without_zero" class="btn btn-success btn-block">Without Zero</button>
+                      <div class="grid grid-cols-12 gap-x-[15px]">
+                        <div class="col-span-12 md:col-span-3 mb-4">
+                          <button type="submit" data-variant="without_zero" class="ui-btn ui-btn-success w-full">Without Zero</button>
                         </div>
-                        <div class="col-md-3 form-group">
-                          <button type="submit" data-variant="with_zero" class="btn btn-primary btn-block">With Zero</button>
+                        <div class="col-span-12 md:col-span-3 mb-4">
+                          <button type="submit" data-variant="with_zero" class="ui-btn ui-btn-primary w-full">With Zero</button>
                         </div>
                       </div>
                     </form>
@@ -216,10 +216,10 @@ $months    = report_options($conn, 'months');
                   </div>
 
                   <!-- Message report -->
-                  <div class="tab-pane fade" id="report-message" role="tabpanel">
+                  <div class="tab-pane" id="report-message" role="tabpanel">
                     <form class="report-form" data-report="message" data-target="#result-message">
-                      <div class="row">
-                        <div class="col-md-3 form-group">
+                      <div class="grid grid-cols-12 gap-x-[15px]">
+                        <div class="col-span-12 md:col-span-3 mb-4">
                           <label>Start Date:</label>
                           <select class="select2" name="start" style="width: 100%;">
                             <option value="">Start Date</option>
@@ -229,7 +229,7 @@ $months    = report_options($conn, 'months');
                             <option value="<?php echo date("Y-m-d"); ?>">Today</option>
                           </select>
                         </div>
-                        <div class="col-md-3 form-group">
+                        <div class="col-span-12 md:col-span-3 mb-4">
                           <label>End Date:</label>
                           <select class="select2" name="end" style="width: 100%;">
                             <option value="">End Date</option>
@@ -239,8 +239,8 @@ $months    = report_options($conn, 'months');
                             <?php } ?>
                           </select>
                         </div>
-                        <div class="col-md-3 form-group"><label>&nbsp;</label><button type="submit" data-variant="with_resto" class="btn btn-success btn-block">With Resto</button></div>
-                        <div class="col-md-3 form-group"><label>&nbsp;</label><button type="submit" data-variant="without_resto" class="btn btn-primary btn-block">Without Resto</button></div>
+                        <div class="col-span-12 md:col-span-3 mb-4"><label>&nbsp;</label><button type="submit" data-variant="with_resto" class="ui-btn ui-btn-success w-full">With Resto</button></div>
+                        <div class="col-span-12 md:col-span-3 mb-4"><label>&nbsp;</label><button type="submit" data-variant="without_resto" class="ui-btn ui-btn-primary w-full">Without Resto</button></div>
                       </div>
                     </form>
                     <div class="report-output" id="result-message"></div>
@@ -258,8 +258,7 @@ $months    = report_options($conn, 'months');
 
   <?php include(__DIR__ . "/libirary/footer.php"); ?>
 
-  <aside class="control-sidebar control-sidebar-dark"></aside>
-</div>
+  </div>
 
 <?php include(__DIR__ . "/libirary/script.php"); ?>
 
@@ -295,7 +294,7 @@ $(function () {
     var payload = $form.serialize() + '&report=' + encodeURIComponent($form.data('report'));
     if ($form.data('variant')) { payload += '&variant=' + encodeURIComponent($form.data('variant')); }
 
-    $target.html('<div class="text-center p-4"><i class="fas fa-spinner fa-spin"></i> Loading...</div>');
+    $target.html('<div class="text-center p-6"><i class="fas fa-spinner fa-spin"></i> Loading...</div>');
 
     $.post('get/report.php', payload)
       .done(function (html) {
@@ -305,7 +304,7 @@ $(function () {
           var title = $t.data('title') || document.title;
           var list  = ($t.data('mode') === 'list');
           var table = $t.DataTable({
-            responsive: true, autoWidth: false, lengthChange: false,
+            responsive: true, autoWidth: false, lengthChange: false, dom: '<"dt-top"lf>rt<"dt-bottom"ip>',
             ordering: list, paging: list, searching: list, info: list,
             buttons: [
               { extend: 'copy',  title: title }, { extend: 'csv',   title: title },
@@ -317,7 +316,7 @@ $(function () {
         });
       })
       .fail(function (xhr) {
-        $target.html(xhr.responseText || '<div class="alert alert-danger">Report could not be loaded.</div>');
+        $target.html(xhr.responseText || '<div class="ui-alert ui-alert-danger">Report could not be loaded.</div>');
       });
   });
 
