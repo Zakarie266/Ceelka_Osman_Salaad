@@ -1,7 +1,8 @@
 <?php
+require_once __DIR__ . '/functions.php';
 require_login(false, '../login.php');
 
-$conn = mysqli_connect("localhost", "u682984824_va8Qg", "Cw!7vQ#2mL9@xR4$kN8pT6zH", "u682984824_WMBVe");
+$conn = mysqli_connect("localhost", "root", "", "");
 if (! empty($_FILES)) {
     // Validating SQL file type by extensions
     if (! in_array(strtolower(pathinfo($_FILES["backup_file"]["name"], PATHINFO_EXTENSION)), array(

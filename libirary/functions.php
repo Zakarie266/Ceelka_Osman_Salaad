@@ -37,7 +37,7 @@ function require_login($ajax = false, $loginUrl = 'login.php')
     if (empty($_SESSION['username'])) {
         if ($ajax) {
             http_response_code(401);
-            exit('<div class="alert alert-warning">Session expired. Please login again.</div>');
+            exit('<div class="ui-alert ui-alert-warning">Session expired. Please login again.</div>');
         }
         header('location: ' . $loginUrl . '?error=Please Make Login');
         exit;
@@ -183,20 +183,20 @@ function report_options($conn, $what)
 /** Header block that every report starts with. */
 function report_heading($title, $subtitle = '')
 {
-    $html  = '<div class="text-center mb-3">';
-    $html .= '<h3 class="mb-0">CEELKA OSMAN SALAD</h3>';
-    $html .= '<h5 class="mb-0 text-uppercase">' . h($title) . '</h5>';
+    $html  = '<div class="text-center mb-4">';
+    $html .= '<h3 class="m-0 text-[1.75rem] font-medium leading-[1.2]">CEELKA OSMAN SALAD</h3>';
+    $html .= '<h5 class="m-0 text-[1.25rem] font-medium leading-[1.2] uppercase">' . h($title) . '</h5>';
     if ($subtitle !== '') {
-        $html .= '<h6 class="text-muted mb-0">' . h($subtitle) . '</h6>';
+        $html .= '<h6 class="m-0 text-base font-medium leading-[1.2] text-[#6c757d]">' . h($subtitle) . '</h6>';
     }
-    $html .= '<small class="text-muted">Generated ' . h(date('Y-m-d H:i')) . '</small>';
+    $html .= '<small class="text-[80%] text-[#6c757d]">Generated ' . h(date('Y-m-d H:i')) . '</small>';
     $html .= '</div>';
     return $html;
 }
 
 function report_alert($message, $type = 'warning')
 {
-    return '<div class="alert alert-' . h($type) . '">' . h($message) . '</div>';
+    return '<div class="ui-alert ui-alert-' . h($type) . '">' . h($message) . '</div>';
 }
 
 /**
@@ -217,8 +217,8 @@ function report_table($conn, $sql, array $headers, $tableId, $title, array $opti
     }
 
     $html  = '<div class="report-buttons mb-2"></div>';
-    $html .= '<div class="table-responsive">';
-    $html .= '<table id="' . h($tableId) . '" class="table table-striped table-bordered report-table"'
+    $html .= '<div class="overflow-x-auto">';
+    $html .= '<table id="' . h($tableId) . '" class="ui-table report-table"'
            . ' data-title="' . h($title) . '" data-mode="' . ($statement ? 'statement' : 'list') . '">';
     $html .= '<thead><tr>';
     foreach ($headers as $head) {
