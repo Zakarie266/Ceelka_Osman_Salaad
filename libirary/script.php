@@ -24,26 +24,33 @@
         "responsive": true, "lengthChange": true, "autoWidth": false, "pageLength": 15, "lengthMenu": [10,15,25,50,100], "order": [],
         "dom": dom,
         "language": {"search": "", "searchPlaceholder": "Search...", "lengthMenu": "Show _MENU_"},
-        "buttons": [
-            "copy", "csv", "excel",
+        buttons: [
+            "copy",
+            "csv",
+            "excel",
             {
-              extend: "pdf",
-              title: "CEELKA BIYAHA OSMAN SALAD",          // title-ka PDF-ka
-              messageTop: "Water Billing System",           // qoraal yar hoos title-ka (ikhtiyaari)
-              filename: "customer_list",                    // magaca faylka la soo dejiyo
-              orientation: "landscape",                     // ikhtiyaari
-              pageSize: "A4"
+                extend: "pdfHtml5",
+                title: "CEELKA BIYAHA OSMAN SALAD",
+                messageTop: "Water Billing System",
+                filename: "customer_list",
+                orientation: "landscape",
+                pageSize: "A4"
             },
             {
-              extend: "print",
-              title: "CEELKA BIYAHA OSMAN SALAD",          // title-ka PDF-ka
-              messageTop: "Water Billing System",           // qoraal yar hoos title-ka (ikhtiyaari)
-              filename: "customer_list",                    // magaca faylka la soo dejiyo
-              orientation: "landscape",                     // ikhtiyaari
-              pageSize: "A4"
-            }, 
+                extend: "print",
+                title: "CEELKA BIYAHA OSMAN SALAD",
+                messageTop: "Water Billing System",
+                customize: function (win) {
+                    $(win.document.body).css(
+                        "font-size", "10pt"
+                    );
+        
+                    $(win.document.body).find("h1")
+                        .css("text-align", "center");
+                }
+            },
             "colvis"
-          ]
+        ]
       });
     }
     if ($("#example2").length) {
