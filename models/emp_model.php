@@ -1,48 +1,48 @@
 <!-- edit user model -->
-      <div class="modal fade" id="insert_employee_modal">
-        <div class="modal-dialog">
-          <div class="modal-content">
-            <div class="modal-header">
-              <h4 class="modal-title">Employee Registration Modal</h4>
-              <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+      <div class="ui-modal" id="insert_employee_modal">
+        <div class="ui-modal-dialog">
+          <div class="ui-modal-content">
+            <div class="ui-modal-header">
+              <h4 class="ui-modal-title">Employee Registration Modal</h4>
+              <button type="button" class="ui-modal-close" data-modal-close aria-label="Close">
                 <span aria-hidden="true">&times;</span>
               </button>
             </div>
             <form action="" method="post">
-              <div class="card-body">
-                <div class="form-group">
+              <div class="ui-card-body">
+                <div class="mb-4">
                     <label >Employee Name</label>
-                    <input type="text" class="form-control" name="ename" required="" placeholder="Enter Fullname">
+                    <input type="text" class="ui-input" name="ename" required="" placeholder="Enter Fullname">
                 </div>
-                <div class="form-group">
+                <div class="mb-4">
                     <label >Contact</label>
-                    <input type="text" class="form-control" name="contact" required="" placeholder="Enter Phone Number">
+                    <input type="text" class="ui-input" name="contact" required="" placeholder="Enter Phone Number">
                 </div>
-                <div class="form-group">
+                <div class="mb-4">
                     <label >Position</label>
-                    <input type="text" class="form-control" name="position" required="" placeholder="Enter Position">
+                    <input type="text" class="ui-input" name="position" required="" placeholder="Enter Position">
                 </div>
-                <div class="form-group">
+                <div class="mb-4">
                    <label>Gender</label>
-                        <select class="custom-select" name="gender" required="">
+                        <select class="ui-input" name="gender" required="">
                           <option selected disabled value="">Select Gender</option>
                           <option>Male</option>
                           <option>Female</option>
                         </select>
                 </div>
-                <div class="form-group">
+                <div class="mb-4">
                     <label >Birthdate</label>
-                    <input type="date" class="form-control" name="birthdate" required="" >
+                    <input type="date" class="ui-input" name="birthdate" required="" >
                 </div>
-                <div class="form-group">
+                <div class="mb-4">
                     <label >Salary</label>
-                    <input type="text" class="form-control" name="salary" required="" placeholder="Enter Salary">
+                    <input type="text" class="ui-input" name="salary" required="" placeholder="Enter Salary">
                 </div>
                 <!-- /.card-body -->
 
-                <div class="modal-footer justify-content-between">
-                  <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
-                  <button type="submit" name="savebtn" class="btn btn-primary">Save</button>
+                <div class="ui-modal-footer justify-between">
+                  <button type="button" class="ui-btn ui-btn-default" data-modal-close>Close</button>
+                  <button type="submit" name="savebtn" class="ui-btn ui-btn-primary">Save</button>
                 </div>
              </div>
           </form>
@@ -58,54 +58,54 @@
 
 
 <!-- edit user model -->
-      <div class="modal fade" id="edit_employee_modal">
-        <div class="modal-dialog">
-          <div class="modal-content">
-            <div class="modal-header">
-              <h4 class="modal-title">Edit Employee Modal</h4>
-              <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+      <div class="ui-modal" id="edit_employee_modal">
+        <div class="ui-modal-dialog">
+          <div class="ui-modal-content">
+            <div class="ui-modal-header">
+              <h4 class="ui-modal-title">Edit Employee Modal</h4>
+              <button type="button" class="ui-modal-close" data-modal-close aria-label="Close">
                 <span aria-hidden="true">&times;</span>
               </button>
             </div>
             <form action="" method="post">
-              <div class="card-body">
-                <div class="form-group">
+              <div class="ui-card-body">
+                <div class="mb-4">
                     <label >Employee ID</label>
-                    <input type="text"  class="form-control" name="eid"  id="eid" readonly>
+                    <input type="text"  class="ui-input" name="eid"  id="eid" readonly>
                 </div>
-                <div class="form-group">
+                <div class="mb-4">
                     <label >Employee Name</label>
-                    <input type="text" class="form-control" name="ename" id="ename" required="" >
+                    <input type="text" class="ui-input" name="ename" id="ename" required="" >
                 </div>
-                <div class="form-group">
+                <div class="mb-4">
                     <label >Contact</label>
-                    <input type="text" class="form-control" name="contact" id="cont" required="">
+                    <input type="text" class="ui-input" name="contact" id="cont" required="">
                 </div>
-                <div class="form-group">
+                <div class="mb-4">
                     <label >Position</label>
-                    <input type="text" class="form-control" name="position" id="position" required="" >
+                    <input type="text" class="ui-input" name="position" id="position" required="" >
                 </div>
-                <div class="form-group">
+                <div class="mb-4">
                    <label>Gender</label>
-                        <select class="custom-select" name="gender" id="gender" required="">
+                        <select class="ui-input" name="gender" id="gender" required="">
                           <option selected disabled value="">Select Gender</option>
                           <option>Male</option>
                           <option>Female</option>
                         </select>
                 </div>
-                <div class="form-group">
+                <div class="mb-4">
                     <label >Birthdate</label>
-                    <input type="date" class="form-control" name="birthdate" id="birthdate" required="" >
+                    <input type="date" class="ui-input" name="birthdate" id="birthdate" required="" >
                 </div>
-                <div class="form-group">
+                <div class="mb-4">
                     <label >Salary</label>
-                    <input type="text" class="form-control" name="salary" id="salary" required="" >
+                    <input type="text" class="ui-input" name="salary" id="salary" required="" >
                 </div>
                 <!-- /.card-body -->
 
-                <div class="modal-footer justify-content-between">
-                  <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
-                  <button type="submit" name="btnedit" class="btn btn-success">Update</button>
+                <div class="ui-modal-footer justify-between">
+                  <button type="button" class="ui-btn ui-btn-default" data-modal-close>Close</button>
+                  <button type="submit" name="btnedit" class="ui-btn ui-btn-success">Update</button>
                 </div>
              </div>
           </form>

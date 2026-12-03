@@ -1,40 +1,40 @@
 <!-- insert Customer model -->
-      <div class="modal fade" id="insert_accoun_modal">
-        <div class="modal-dialog">
-          <div class="modal-content">
-            <div class="modal-header">
-              <h4 class="modal-title">Accoun Registration Modal</h4>
-              <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+      <div class="ui-modal" id="insert_accoun_modal">
+        <div class="ui-modal-dialog">
+          <div class="ui-modal-content">
+            <div class="ui-modal-header">
+              <h4 class="ui-modal-title">Accoun Registration Modal</h4>
+              <button type="button" class="ui-modal-close" data-modal-close aria-label="Close">
                 <span aria-hidden="true">&times;</span>
               </button>
             </div>
             <form action="" method="post">
-              <div class="card-body">
-                <div class="form-group">
+              <div class="ui-card-body">
+                <div class="mb-4">
                     <label >Accoun No.</label>
-                    <input type="text" class="form-control" name="accno" required="" placeholder="Enter Accoun Number">
+                    <input type="text" class="ui-input" name="accno" required="" placeholder="Enter Accoun Number">
                 </div>
-                <div class="form-group">
+                <div class="mb-4">
                     <label >Accoun Name</label>
-                    <input type="text" class="form-control" name="acname" required="" placeholder="Enter Accoun Name">
+                    <input type="text" class="ui-input" name="acname" required="" placeholder="Enter Accoun Name">
                 </div>
-                <div class="form-group">
+                <div class="mb-4">
                     <label >Accoun Type</label>
-                    <input type="text" class="form-control" name="actype" required="" placeholder="Enter Accoun Type">
+                    <input type="text" class="ui-input" name="actype" required="" placeholder="Enter Accoun Type">
                 </div>
-                <div class="form-group">
+                <div class="mb-4">
                     <label >Balance</label>
-                    <input type="text" class="form-control" name="balance" required="" placeholder="Enter Balance">
+                    <input type="text" class="ui-input" name="balance" required="" placeholder="Enter Balance">
                 </div>
-                <div class="form-group">
+                <div class="mb-4">
                    <label >Registration Date</label>
-                   <input type="date" class="form-control" name="date" required="" >
+                   <input type="date" class="ui-input" name="date" required="" >
                 </div>
                 <!-- /.card-body -->
 
-                <div class="modal-footer justify-content-between">
-                   <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
-                   <button type="submit" name="btnsave" class="btn btn-primary">Save</button>
+                <div class="ui-modal-footer justify-between">
+                   <button type="button" class="ui-btn ui-btn-default" data-modal-close>Close</button>
+                   <button type="submit" name="btnsave" class="ui-btn ui-btn-primary">Save</button>
                 </div>
              </div>
           </form>
@@ -50,46 +50,46 @@
 
 
 <!-- edit user model -->
-      <div class="modal fade" id="edit_accoun_modal">
-        <div class="modal-dialog">
-          <div class="modal-content">
-            <div class="modal-header">
-              <h4 class="modal-title">Edit Accoun Modal</h4>
-              <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+      <div class="ui-modal" id="edit_accoun_modal">
+        <div class="ui-modal-dialog">
+          <div class="ui-modal-content">
+            <div class="ui-modal-header">
+              <h4 class="ui-modal-title">Edit Accoun Modal</h4>
+              <button type="button" class="ui-modal-close" data-modal-close aria-label="Close">
                 <span aria-hidden="true">&times;</span>
               </button>
             </div>
             <form action="" method="post">
-              <div class="card-body">
-                <div class="form-group">
+              <div class="ui-card-body">
+                <div class="mb-4">
                     <label >Accoun ID</label>
-                    <input type="text"  class="form-control" name="acid"  id="acid" readonly>
+                    <input type="text"  class="ui-input" name="acid"  id="acid" readonly>
                 </div>
-                <div class="form-group">
+                <div class="mb-4">
                     <label >Accoun No.</label>
-                    <input type="text" class="form-control" name="accno" id="accno" required="" >
+                    <input type="text" class="ui-input" name="accno" id="accno" required="" >
                 </div>
-                <div class="form-group">
+                <div class="mb-4">
                     <label >Accoun Name</label>
-                    <input type="text" class="form-control" name="acname"  id="acname" required="">
+                    <input type="text" class="ui-input" name="acname"  id="acname" required="">
                 </div>
-                <div class="form-group">
+                <div class="mb-4">
                     <label >Accoun Type</label>
-                    <input type="text" class="form-control" name="actype"  id="actype" required="">
+                    <input type="text" class="ui-input" name="actype"  id="actype" required="">
                 </div>
-                <div class="form-group">
+                <div class="mb-4">
                    <label >Balance</label>
-                   <input type="text" class="form-control" name="balance"  id="balance"required="">
+                   <input type="text" class="ui-input" name="balance"  id="balance"required="">
                 </div>
-                <div class="form-group">
+                <div class="mb-4">
                    <label >Registration Date</label>
-                   <input type="date" class="form-control" name="date" id="date" required="" >
+                   <input type="date" class="ui-input" name="date" id="date" required="" >
                 </div>
                 <!-- /.card-body -->
 
-                <div class="modal-footer justify-content-between">
-                  <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
-                  <button type="submit" name="btnedit" class="btn btn-success">Update</button>
+                <div class="ui-modal-footer justify-between">
+                  <button type="button" class="ui-btn ui-btn-default" data-modal-close>Close</button>
+                  <button type="submit" name="btnedit" class="ui-btn ui-btn-success">Update</button>
                 </div>
              </div>
           </form>

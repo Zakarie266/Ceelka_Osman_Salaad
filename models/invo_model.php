@@ -1,21 +1,21 @@
 <!-- insert Customer model -->
-      <div class="modal fade" id="insert_invoice_modal">
-        <div class="modal-dialog modal-xl">
-          <div class="modal-content">
-            <div class="modal-header">
-              <h4 class="modal-title">Create Charge  Modal</h4>
-              <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+      <div class="ui-modal" id="insert_invoice_modal">
+        <div class="ui-modal-dialog max-w-[1140px]">
+          <div class="ui-modal-content">
+            <div class="ui-modal-header">
+              <h4 class="ui-modal-title">Create Charge  Modal</h4>
+              <button type="button" class="ui-modal-close" data-modal-close aria-label="Close">
                 <span aria-hidden="true">&times;</span>
               </button>
             </div>
            <form class="frm" name="myform" action="" method="post">
-            <div class="card-body">
-              <div class="row">
-                <div class="col-lg-6"> 
-                <div class="form-group">
+            <div class="ui-card-body">
+              <div class="grid grid-cols-12 gap-x-[15px]">
+                <div class="col-span-12 lg:col-span-6"> 
+                <div class="mb-4">
                     <label >Customer Name</label>
-                    <select class="form-control" name="custname" id="dropdowns" required="" >
-                    <option class="form-control" selected disabled>Select Customer Name</option>
+                    <select class="ui-input" name="custname" id="dropdowns" required="" >
+                    <option class="ui-input" selected disabled>Select Customer Name</option>
                     <?php 
                     $soo_aqri = mysqli_query($conn, "select cust_id,CustomerName from customer");
                     while ($row =  mysqli_fetch_array($soo_aqri)) {
@@ -25,48 +25,48 @@
                     </select>
                 </div>
                 </div>
-                <div class="col-lg-6"> 
-                <div class="form-group">
+                <div class="col-span-12 lg:col-span-6"> 
+                <div class="mb-4">
                     <label >MC Hore</label>
-                    <input type="text" class="form-control" name="mchore" id="muhore" irequired=""  >
+                    <input type="text" class="ui-input" name="mchore" id="muhore" irequired=""  >
                 </div>
                 </div>
-                <div class="col-lg-6"> 
-                <div class="form-group">
+                <div class="col-span-12 lg:col-span-6"> 
+                <div class="mb-4">
                     <label >MC Danbe</label>
-                    <input type="text" class="form-control" name="mcdanbe" id="mcdanbe" required="" onkeyup="jar()">
+                    <input type="text" class="ui-input" name="mcdanbe" id="mcdanbe" required="" onkeyup="jar()">
                 </div>
                 </div>
-                <div class="col-lg-6"> 
-                <div class="form-group">
+                <div class="col-span-12 lg:col-span-6"> 
+                <div class="mb-4">
                     <label >Farqi</label>
-                    <input type="text" class="form-control" name="farqi" id="farqi" readonly="" >
+                    <input type="text" class="ui-input" name="farqi" id="farqi" readonly="" >
                 </div>
                 </div>
-                <div class="col-lg-6"> 
-                <div class="form-group">
+                <div class="col-span-12 lg:col-span-6"> 
+                <div class="mb-4">
                     <label >Rate</label>
-                    <input type="text" class="form-control"  name="rate" id="rate" required="" onkeyup="dhufo()" >
+                    <input type="text" class="ui-input"  name="rate" id="rate" required="" onkeyup="dhufo()" >
                 </div>
                 </div>
-                <div class="col-lg-6"> 
-                <div class="form-group">
+                <div class="col-span-12 lg:col-span-6"> 
+                <div class="mb-4">
                     <label >Balance</label>
-                    <input type="text" class="form-control" name="balance" id="balance"  readonly="" >
+                    <input type="text" class="ui-input" name="balance" id="balance"  readonly="" >
                 </div>
                 </div>
-                <div class="col-lg-6"> 
-                <div class="form-group">
+                <div class="col-span-12 lg:col-span-6"> 
+                <div class="mb-4">
                     <label >Month Date</label>
-                    <input type="date" class="form-control" name="date" value="<?php echo $tariikh ?>" required="" >
+                    <input type="date" class="ui-input" name="date" value="<?php echo $tariikh ?>" required="" >
                 </div>
                 </div>
-                <div class="col-lg-12"> 
+                <div class="col-span-12 lg:col-span-12"> 
                 <!-- /.card-body -->
 
-                <div class="modal-footer justify-content-between">
-                   <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
-                   <button type="submit" name="btnsave" class="btn btn-primary">Save</button>
+                <div class="ui-modal-footer justify-between">
+                   <button type="button" class="ui-btn ui-btn-default" data-modal-close>Close</button>
+                   <button type="submit" name="btnsave" class="ui-btn ui-btn-primary">Save</button>
                 </div>
              </div>
            </div>
@@ -82,72 +82,72 @@
 
 
 <!-- edit user model -->
-      <div class="modal fade" id="edit_invoice_modal">
-        <div class="modal-dialog modal-xl">
-          <div class="modal-content">
-            <div class="modal-header">
-              <h4 class="modal-title">Edit Charge  Modal</h4>
-              <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+      <div class="ui-modal" id="edit_invoice_modal">
+        <div class="ui-modal-dialog max-w-[1140px]">
+          <div class="ui-modal-content">
+            <div class="ui-modal-header">
+              <h4 class="ui-modal-title">Edit Charge  Modal</h4>
+              <button type="button" class="ui-modal-close" data-modal-close aria-label="Close">
                 <span aria-hidden="true">&times;</span>
               </button>
             </div>
            <form class="frm" name="myform" action="" method="post">
-            <div class="card-body">
-              <div class="row">
-                <div class="col-lg-6"> 
-                <div class="form-group">
+            <div class="ui-card-body">
+              <div class="grid grid-cols-12 gap-x-[15px]">
+                <div class="col-span-12 lg:col-span-6"> 
+                <div class="mb-4">
                     <label >Charge No.</label>
-                    <input type="text"  class="form-control" name="vid" id="invid" readonly>
+                    <input type="text"  class="ui-input" name="vid" id="invid" readonly>
                 </div>
                 </div>
-                <div class="col-lg-6"> 
-                <div class="form-group">
+                <div class="col-span-12 lg:col-span-6"> 
+                <div class="mb-4">
                     <label >Guri No.</label>
-                    <input type="text" class="form-control" name="cid" id="cname"  readonly>
+                    <input type="text" class="ui-input" name="cid" id="cname"  readonly>
                 </div>
                 </div>
-                <div class="col-lg-6"> 
-                <div class="form-group">
+                <div class="col-span-12 lg:col-span-6"> 
+                <div class="mb-4">
                     <label >MC Hore</label>
-                    <input type="text" class="form-control" name="mhore" id="mhore" required="" >
+                    <input type="text" class="ui-input" name="mhore" id="mhore" required="" >
                 </div>
                 </div>
-                <div class="col-lg-6"> 
-                <div class="form-group">
+                <div class="col-span-12 lg:col-span-6"> 
+                <div class="mb-4">
                     <label >MC Danbe</label>
-                    <input type="text" class="form-control" name="mdanbe" id="mdanbe" required="" >
+                    <input type="text" class="ui-input" name="mdanbe" id="mdanbe" required="" >
                 </div>
                 </div>
-                <div class="col-lg-6"> 
-                <div class="form-group">
+                <div class="col-span-12 lg:col-span-6"> 
+                <div class="mb-4">
                     <label >Farqi</label>
-                    <input type="text" class="form-control" name="farqi" id="farqiga" required="" >
+                    <input type="text" class="ui-input" name="farqi" id="farqiga" required="" >
                 </div>
                 </div>
-                <div class="col-lg-6"> 
-                <div class="form-group">
+                <div class="col-span-12 lg:col-span-6"> 
+                <div class="mb-4">
                     <label >Rate</label>
-                    <input type="text" class="form-control" name="rate" id="rateka" required="" >
+                    <input type="text" class="ui-input" name="rate" id="rateka" required="" >
                 </div>
                 </div>
-                <div class="col-lg-6"> 
-                <div class="form-group">
+                <div class="col-span-12 lg:col-span-6"> 
+                <div class="mb-4">
                     <label >Balance</label>
-                    <input type="text" class="form-control" name="balance" id="balancega" required="" >
+                    <input type="text" class="ui-input" name="balance" id="balancega" required="" >
                 </div>
                 </div>
-                <div class="col-lg-6"> 
-                <div class="form-group">
+                <div class="col-span-12 lg:col-span-6"> 
+                <div class="mb-4">
                     <label >Month Date</label>
-                    <input type="Date" class="form-control" name="date" id="dateka" required="" >
+                    <input type="Date" class="ui-input" name="date" id="dateka" required="" >
                 </div>
                 </div>
-                <div class="col-lg-12"> 
+                <div class="col-span-12 lg:col-span-12"> 
                 <!-- /.card-body -->
 
-                <div class="modal-footer justify-content-between">
-                  <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
-                  <button type="submit" name="btnedit" class="btn btn-success">Update</button>
+                <div class="ui-modal-footer justify-between">
+                  <button type="button" class="ui-btn ui-btn-default" data-modal-close>Close</button>
+                  <button type="submit" name="btnedit" class="ui-btn ui-btn-success">Update</button>
                 </div>
               </div>
              </div>

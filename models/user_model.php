@@ -1,49 +1,49 @@
 <!-- edit user model -->
-      <div class="modal fade" id="edit_user_modal">
-        <div class="modal-dialog">
-          <div class="modal-content">
-            <div class="modal-header">
-              <h4 class="modal-title">Edit User Modal</h4>
-              <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+      <div class="ui-modal" id="edit_user_modal">
+        <div class="ui-modal-dialog">
+          <div class="ui-modal-content">
+            <div class="ui-modal-header">
+              <h4 class="ui-modal-title">Edit User Modal</h4>
+              <button type="button" class="ui-modal-close" data-modal-close aria-label="Close">
                 <span aria-hidden="true">&times;</span>
               </button>
             </div>
             <form action="" method="post">
-               <div class="card-body">
-                <div class="form-group">
+               <div class="ui-card-body">
+                <div class="mb-4">
                     <label >User ID</label>
-                    <input type="text"  class="form-control" name="uid"  id="uid" readonly>
+                    <input type="text"  class="ui-input" name="uid"  id="uid" readonly>
                 </div>
-                <div class="form-group">
+                <div class="mb-4">
                     <label >Employee ID</label>
-                    <input type="text"  class="form-control" name="eid"  id="eid" readonly>
+                    <input type="text"  class="ui-input" name="eid"  id="eid" readonly>
                 </div>
-                <div class="form-group">
+                <div class="mb-4">
                     <label >Username</label>
-                    <input type="text" class="form-control" name="uname"  id="uname" required="">
+                    <input type="text" class="ui-input" name="uname"  id="uname" required="">
                 </div>
-                <div class="form-group">
+                <div class="mb-4">
                     <label >Password</label>
-                    <input type="text" class="form-control" name="pass"  id="pass" required="">
+                    <input type="text" class="ui-input" name="pass"  id="pass" required="">
                 </div>
-                <div class="form-group">
+                <div class="mb-4">
                    <label>User Type</label>
-                        <select class="custom-select" name="utype" id="utype" required="">
+                        <select class="ui-input" name="utype" id="utype" required="">
                           <option selected disabled value="">Select User Type</option>
                           <option>Admin</option>
                           <option>Mannager</option>
                           <option>User</option>
                         </select>
                 </div>
-                <div class="form-group">
+                <div class="mb-4">
                    <label >Registered Date</label>
-                   <input type="date" class="form-control" name="dat"  id="date">
+                   <input type="date" class="ui-input" name="dat"  id="date">
                 </div>
                 <!-- /.card-body -->
 
-            <div class="modal-footer justify-content-between">
-              <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
-              <button type="submit" name="btnedit" class="btn btn-success">Update</button>
+            <div class="ui-modal-footer justify-between">
+              <button type="button" class="ui-btn ui-btn-default" data-modal-close>Close</button>
+              <button type="submit" name="btnedit" class="ui-btn ui-btn-success">Update</button>
             </div>
           </div>
           </form>
@@ -58,21 +58,21 @@
 <!-- ends -->
 
 <!-- insert user model -->
-      <div class="modal fade" id="insert_user_modal">
-        <div class="modal-dialog">
-          <div class="modal-content">
-            <div class="modal-header">
-              <h4 class="modal-title">User Registration Modal</h4>
-              <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+      <div class="ui-modal" id="insert_user_modal">
+        <div class="ui-modal-dialog">
+          <div class="ui-modal-content">
+            <div class="ui-modal-header">
+              <h4 class="ui-modal-title">User Registration Modal</h4>
+              <button type="button" class="ui-modal-close" data-modal-close aria-label="Close">
                 <span aria-hidden="true">&times;</span>
               </button>
             </div>
             <form action="" method="post">
-               <div class="card-body">
-                <div class="form-group">
+               <div class="ui-card-body">
+                <div class="mb-4">
                     <label >Employee Name</label>
-                    <select class="form-control" name="empname" required="" >
-                    <option class="form-control" selected disabled>Select Employee Name</option>
+                    <select class="ui-input" name="empname" required="" >
+                    <option class="ui-input" selected disabled>Select Employee Name</option>
                     <?php
                     $soo_aqri = mysqli_query($conn, "select emp_id,fullname from employees");
                     while ($row =  mysqli_fetch_array($soo_aqri)) {
@@ -81,32 +81,32 @@
                     ?>
                     </select>
                 </div>
-                <div class="form-group">
+                <div class="mb-4">
                     <label >Username</label>
-                    <input type="text" class="form-control" name="username" required="" placeholder="Enter Username">
+                    <input type="text" class="ui-input" name="username" required="" placeholder="Enter Username">
                 </div>
-                <div class="form-group">
+                <div class="mb-4">
                     <label >Password</label>
-                    <input type="password" class="form-control" name="password" required="" placeholder="Enter Password">
+                    <input type="password" class="ui-input" name="password" required="" placeholder="Enter Password">
                 </div>
-                <div class="form-group">
+                <div class="mb-4">
                     <label>User Type</label> 
-                        <select class="custom-select" name="usertype" required="">
+                        <select class="ui-input" name="usertype" required="">
                           <option selected disabled value="">Select User Type</option>
                           <option>Admin</option>
                           <option>Mannager</option>
                           <option>User</option>
                         </select>
                 </div>
-                <div class="form-group">
+                <div class="mb-4">
                     <label >Registered Date</label>
-                    <input type="date" class="form-control" name="date" required="" >
+                    <input type="date" class="ui-input" name="date" required="" >
                 </div>
                 <!-- /.card-body -->
 
-            <div class="modal-footer justify-content-between">
-              <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
-              <button type="submit" name="btnregister" class="btn btn-primary">Register</button>
+            <div class="ui-modal-footer justify-between">
+              <button type="button" class="ui-btn ui-btn-default" data-modal-close>Close</button>
+              <button type="submit" name="btnregister" class="ui-btn ui-btn-primary">Register</button>
             </div>
            </div>
           </form>
